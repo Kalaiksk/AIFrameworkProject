@@ -1,0 +1,15 @@
+[
+    {
+     "testname":"Validlogin",
+    "email":"kalaik20@gmail.com",
+    "password":"Pineapple@123",
+    "expected":"success"
+    },
+    
+    {
+    "testname":"Invalidlogin",
+    "email":"kalai34fksk20@gmail.com",
+    "password":"testks",
+    "expected":"failure"
+    }
+]

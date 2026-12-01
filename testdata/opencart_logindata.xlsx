@@ -1,0 +1,3 @@
+testname	email	password	expected
+Validlogin	kalaiksk20@gmail.com	Pineapple@123	success
+Invalidlogin	absdg@gmail.com	etshsn	failure

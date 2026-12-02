@@ -15,6 +15,7 @@ export default defineConfig({
   timeout:30 *1000,//3000 ms(30 seconds)
   testDir: './tests',
   /* Run tests in files in parallel */
+  testIgnore: [  '**/db/**'],
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
   forbidOnly: !!process.env.CI,

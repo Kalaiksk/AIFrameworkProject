@@ -33,7 +33,8 @@ export class RegisterPage {
    * @returns Promise<boolean> - true if the registration form is displayed
    */
   async isRegisterPageExists(): Promise<boolean> {
-    return this.page.getByRole('heading', { name: 'Register Account', exact: true }).isVisible();
+    await this.page.getByRole('heading', { name: 'Register Account', exact: true }).waitFor({ state: 'visible' });
+    return true;
   }
 
   /**

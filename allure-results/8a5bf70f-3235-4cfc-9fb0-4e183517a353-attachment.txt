@@ -1,0 +1,2 @@
+Status: 201
+Response: {"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsInVzZXIiOiJtb3JfMjMxNCIsImlhdCI6MTc5NjI0NjAzOH0.C-1lc0L3IUn3VgxeuKS6RSGmPb_r8lKTx3EjohUGnl8"}

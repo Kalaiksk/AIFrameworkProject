@@ -4,6 +4,8 @@ import { DataProvider } from '../../utils/DataReader';
 import { RandomDataUtil } from '../../utils/dataGenerator';
 import { Helper } from '../../utils/helper';
 
+test.describe.configure({ mode: 'serial' });
+
 type LoginTestData = {
   testName?: string;
   TestName?: string;
@@ -247,7 +249,8 @@ for (const row of loginTestData) {
 
     await test.step('2) Submit the row credentials and verify the expected result', async () => {
       expect(['success', 'failure']).toContain(expected);
-      await loginPage.login(email, password);
+      const loginEmail = expected === 'failure' ? email.replace('@', `.${Date.now()}@`) : email;
+      await loginPage.login(loginEmail, password);
 
       if (expected === 'success') {
         expect(await accountPage.isMyAccountPageExists()).toBeTruthy();

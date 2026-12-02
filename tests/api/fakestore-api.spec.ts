@@ -6,7 +6,21 @@ import { Routes } from '../../api/endpoints/routes';
 import { DataProvider } from '../../utils/DataReader';
 import { RandomDataUtil } from '../../utils/dataGenerator';
 
-dotenv.config();
+//dotenv.config(
+//  {
+//    path: path.resolve(process.cwd(), '.env'),
+//  override: true
+//  });
+
+const envResult = dotenv.config({
+    path: path.resolve(process.cwd(), '.env'),
+    override: true
+});
+
+  console.log('ENV file path:', path.resolve(process.cwd(), '.env'));
+console.log('ENV loading error:', envResult.error?.message ?? 'None');
+console.log('API_USERNAME loaded:', Boolean(process.env.API_USERNAME));
+console.log('API_PASSWORD loaded:', Boolean(process.env.API_PASSWORD));
 
 test.describe('FakeStore API Tests', () => {
   // ---------------------------------------------------------
@@ -25,25 +39,61 @@ test.describe('FakeStore API Tests', () => {
   // Authentication
   // ---------------------------------------------------------
 
-  test('POST - Successful login @master @sanity @api', async ({ request }) => {
+ /* test('POST - Successful login @master @sanity @api', async ({ request }) => {
     const username = process.env.USERNAME ?? '';
     const password = process.env.PASSWORD ?? '';
 
-    expect(username, 'USERNAME must be configured for successful authentication').not.toBe('');
+        expect(username, 'USERNAME must be configured for successful authentication').not.toBe('');
     expect(password, 'PASSWORD must be configured for successful authentication').not.toBe('');
 
     const response = await request.post(`${BASE_URL}${Routes.AUTH_LOGIN}`, {
       data: { username, password },
     });
 
-    expect(response.status(), 'Successful authentication should return status 201').toBe(201);
+    //api response
+    console.log('Status:', response.status());
+    console.log('Response:', await response.text());
+
+    expect(response.status(), 'Successful authentication should return status 200').toBe(200);
 
     const responseBody = await response.json();
 
     expect(responseBody.token, 'The login response should contain a token').toEqual(expect.any(String));
     expect(responseBody.token.length, 'The authentication token should not be empty').toBeGreaterThan(0);
-  });
+  });*/
+//sample
+test('POST - Successful login test @master @sanity @api', async ({ request }) => {
+ const username = process.env.API_USERNAME ?? '';
+    const password = process.env.API_PASSWORD ?? '';
 
+    console.log('API_USERNAME:', process.env.API_USERNAME);
+console.log('API_PASSWORD loaded:', !!process.env.API_PASSWORD);
+
+    expect(username).not.toBe('');
+    expect(password).not.toBe('');
+    const payload = {
+         username,
+        password
+    };
+
+    const response = await request.post(
+        `${BASE_URL}${Routes.AUTH_LOGIN}`,
+        { data: payload }
+    );
+
+   expect(response.status(),
+        'Successful authentication should return status 201'
+    ).toBe(201);
+
+    const responseBody = await response.json();
+
+    console.log('Login Response:', responseBody);
+
+    expect(responseBody.token).toEqual(expect.any(String));
+    expect(responseBody.token.length).toBeGreaterThan(0);
+      console.log('Login successful. Token received.');
+});
+//
   test('POST - Invalid login @master @regression @api', async ({ request }) => {
     const payload = RandomDataUtil.generateInvalidLoginPayload();
     const response = await request.post(`${BASE_URL}${Routes.AUTH_LOGIN}`, { data: payload });

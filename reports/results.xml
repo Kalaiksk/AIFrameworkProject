@@ -1,6 +1,6 @@
-<testsuites id="" name="" tests="9" failures="0" skipped="0" errors="0" time="66.97738999999966">
-<testsuite name="web\opencart-web.spec.ts" timestamp="2026-12-02T22:18:49.728Z" hostname="chromium" tests="9" failures="0" skipped="0" time="60.827" errors="0">
-<testcase name="Customer registration flow @master @sanity @regression @web" classname="web\opencart-web.spec.ts" time="10.333">
+<testsuites id="" name="" tests="9" failures="0" skipped="0" errors="0" time="69.39612799999999">
+<testsuite name="web\opencart-web.spec.ts" timestamp="2026-12-03T10:29:45.037Z" hostname="chromium" tests="9" failures="0" skipped="0" time="61.24" errors="0">
+<testcase name="Customer registration flow @master @sanity @regression @web" classname="web\opencart-web.spec.ts" time="10.504">
 <properties>
 <property name="serial" value="">
 </property>
@@ -10,7 +10,7 @@
 ]]>
 </system-out>
 </testcase>
-<testcase name="Valid customer login flow @master @sanity @regression @web" classname="web\opencart-web.spec.ts" time="7.376">
+<testcase name="Valid customer login flow @master @sanity @regression @web" classname="web\opencart-web.spec.ts" time="8.04">
 <properties>
 <property name="serial" value="">
 </property>
@@ -20,7 +20,7 @@
 ]]>
 </system-out>
 </testcase>
-<testcase name="Invalid customer login flow @master @regression @web" classname="web\opencart-web.spec.ts" time="4.547">
+<testcase name="Invalid customer login flow @master @regression @web" classname="web\opencart-web.spec.ts" time="5.437">
 <properties>
 <property name="serial" value="">
 </property>
@@ -30,7 +30,7 @@
 ]]>
 </system-out>
 </testcase>
-<testcase name="Customer logout flow @master @regression @web" classname="web\opencart-web.spec.ts" time="6.356">
+<testcase name="Customer logout flow @master @regression @web" classname="web\opencart-web.spec.ts" time="6.459">
 <properties>
 <property name="serial" value="">
 </property>
@@ -40,7 +40,7 @@
 ]]>
 </system-out>
 </testcase>
-<testcase name="Product search flow @master @sanity @regression @web" classname="web\opencart-web.spec.ts" time="3.275">
+<testcase name="Product search flow @master @sanity @regression @web" classname="web\opencart-web.spec.ts" time="2.97">
 <properties>
 <property name="serial" value="">
 </property>
@@ -50,7 +50,7 @@
 ]]>
 </system-out>
 </testcase>
-<testcase name="Add product to shopping cart @master @sanity @regression @web" classname="web\opencart-web.spec.ts" time="7.2">
+<testcase name="Add product to shopping cart @master @sanity @regression @web" classname="web\opencart-web.spec.ts" time="5.027">
 <properties>
 <property name="serial" value="">
 </property>
@@ -60,7 +60,7 @@
 ]]>
 </system-out>
 </testcase>
-<testcase name="End-to-end customer shopping journey @master @regression @end-to-end @web" classname="web\opencart-web.spec.ts" time="12.129">
+<testcase name="End-to-end customer shopping journey @master @regression @end-to-end @web" classname="web\opencart-web.spec.ts" time="13.169">
 <properties>
 <property name="serial" value="">
 </property>
@@ -70,7 +70,7 @@
 ]]>
 </system-out>
 </testcase>
-<testcase name="Validlogin login from CSV @master @regression @datadriven @web" classname="web\opencart-web.spec.ts" time="4.58">
+<testcase name="Validlogin login from CSV @master @regression @datadriven @web" classname="web\opencart-web.spec.ts" time="5.107">
 <properties>
 <property name="serial" value="">
 </property>
@@ -80,7 +80,7 @@
 ]]>
 </system-out>
 </testcase>
-<testcase name="Invalidlogin login from CSV @master @regression @datadriven @web" classname="web\opencart-web.spec.ts" time="5.031">
+<testcase name="Invalidlogin login from CSV @master @regression @datadriven @web" classname="web\opencart-web.spec.ts" time="4.527">
 <properties>
 <property name="serial" value="">
 </property>

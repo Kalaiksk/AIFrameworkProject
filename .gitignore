@@ -1,12 +1,24 @@
 
-# Playwright
-node_modules/
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+#Playwright test artifacts
 /test-results/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
-# Environment variables
-.env
-.env.*
-!.env.example
+
+#Reports
+/reports/
+/allure-results/
+/allure-report/
+/custom-report/
+
+#Tool /IDE config (local caches , not project files)
+.claude
+.commandcode/
+.playwright-cli/
+.playwright-mcp/

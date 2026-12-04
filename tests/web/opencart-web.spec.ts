@@ -169,7 +169,7 @@ test('Add product to shopping cart @master @sanity @regression @web', async ({ h
   console.log('✅ Add product to shopping cart completed successfully.');
 });
 
-test('End-to-end customer shopping journey @master @regression @end-to-end @web', async ({
+test('End-to-end customer shopping journey @master @regression @e2e @web', async ({
   homePage,
   registerPage,
   registrationSuccessPage,

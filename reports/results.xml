@@ -1,92 +1,12 @@
-<testsuites id="" name="" tests="9" failures="0" skipped="0" errors="0" time="69.39612799999999">
-<testsuite name="web\opencart-web.spec.ts" timestamp="2026-12-03T10:29:45.037Z" hostname="chromium" tests="9" failures="0" skipped="0" time="61.24" errors="0">
-<testcase name="Customer registration flow @master @sanity @regression @web" classname="web\opencart-web.spec.ts" time="10.504">
-<properties>
-<property name="serial" value="">
-</property>
-</properties>
-<system-out>
-<![CDATA[✅ Customer registration flow completed successfully.
-]]>
-</system-out>
-</testcase>
-<testcase name="Valid customer login flow @master @sanity @regression @web" classname="web\opencart-web.spec.ts" time="8.04">
-<properties>
-<property name="serial" value="">
-</property>
-</properties>
-<system-out>
-<![CDATA[✅ Valid customer login flow completed successfully.
-]]>
-</system-out>
-</testcase>
-<testcase name="Invalid customer login flow @master @regression @web" classname="web\opencart-web.spec.ts" time="5.437">
-<properties>
-<property name="serial" value="">
-</property>
-</properties>
-<system-out>
-<![CDATA[✅ Invalid customer login flow completed successfully.
-]]>
-</system-out>
-</testcase>
-<testcase name="Customer logout flow @master @regression @web" classname="web\opencart-web.spec.ts" time="6.459">
-<properties>
-<property name="serial" value="">
-</property>
-</properties>
-<system-out>
-<![CDATA[✅ Customer logout flow completed successfully.
-]]>
-</system-out>
-</testcase>
-<testcase name="Product search flow @master @sanity @regression @web" classname="web\opencart-web.spec.ts" time="2.97">
-<properties>
-<property name="serial" value="">
-</property>
-</properties>
-<system-out>
-<![CDATA[✅ Product search flow completed successfully.
-]]>
-</system-out>
-</testcase>
-<testcase name="Add product to shopping cart @master @sanity @regression @web" classname="web\opencart-web.spec.ts" time="5.027">
-<properties>
-<property name="serial" value="">
-</property>
-</properties>
-<system-out>
-<![CDATA[✅ Add product to shopping cart completed successfully.
-]]>
-</system-out>
-</testcase>
-<testcase name="End-to-end customer shopping journey @master @regression @end-to-end @web" classname="web\opencart-web.spec.ts" time="13.169">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="25.546878999999997">
+<testsuite name="web\opencart-web.spec.ts" timestamp="2026-12-04T01:21:41.528Z" hostname="chromium" tests="1" failures="0" skipped="0" time="18.41" errors="0">
+<testcase name="End-to-end customer shopping journey @master @regression @e2e @web" classname="web\opencart-web.spec.ts" time="18.41">
 <properties>
 <property name="serial" value="">
 </property>
 </properties>
 <system-out>
 <![CDATA[✅ End-to-end customer shopping journey completed successfully.
-]]>
-</system-out>
-</testcase>
-<testcase name="Validlogin login from CSV @master @regression @datadriven @web" classname="web\opencart-web.spec.ts" time="5.107">
-<properties>
-<property name="serial" value="">
-</property>
-</properties>
-<system-out>
-<![CDATA[✅ Data-driven login scenario "Validlogin" completed successfully.
-]]>
-</system-out>
-</testcase>
-<testcase name="Invalidlogin login from CSV @master @regression @datadriven @web" classname="web\opencart-web.spec.ts" time="4.527">
-<properties>
-<property name="serial" value="">
-</property>
-</properties>
-<system-out>
-<![CDATA[✅ Data-driven login scenario "Invalidlogin" completed successfully.
 ]]>
 </system-out>
 </testcase>
